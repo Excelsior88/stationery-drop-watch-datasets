@@ -1,0 +1,204 @@
+{
+  "dataset": "Stationery Drop Watch Monthly Restock Report, Issue #1, November 2026: summary tables",
+  "publisher": "Stationery Drop Watch LLC",
+  "source_report": "https://stationerydropwatch.com/reports/2026-11/",
+  "source_event_log": "https://stationerydropwatch.com/data/changes.json",
+  "period": "2026-11-01 to 2026-11-30 (UTC calendar month)",
+  "report_data_as_of": "2026-12-23",
+  "event_log_fetched_utc": "2026-12-28T02:25:57+00:00",
+  "event_log_sha256": "2a179a2b6d38346f04028adb55aeb2485720b3640550451d9e018a50c20bdacf",
+  "event_log_total_events": 2047,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "overall": {
+    "status_changes": 350,
+    "restocks_detected": 110,
+    "restock_to_sellout_cycles": 94,
+    "listings_in_cycles": 43,
+    "median_time_in_stock_hours": 2.75,
+    "mean_time_in_stock_hours": 27.6,
+    "status_changes_nov_10_to_30": 338,
+    "listings_with_november_changes": 187,
+    "shops_with_november_changes": 24
+  },
+  "sellout_speed_cumulative": [
+    {
+      "threshold": "1 hour or less",
+      "cycles": 33,
+      "share_of_94_pct": 35.1
+    },
+    {
+      "threshold": "4 hours or less",
+      "cycles": 57,
+      "share_of_94_pct": 60.6
+    },
+    {
+      "threshold": "24 hours or less",
+      "cycles": 76,
+      "share_of_94_pct": 80.9
+    }
+  ],
+  "store_groups": [
+    {
+      "group": "Official brand stores",
+      "cycles": 64,
+      "median_time_in_stock_hours": 1.95,
+      "gone_within_1_hour_pct": 40.6,
+      "gone_within_24_hours_pct": 92.2
+    },
+    {
+      "group": "Independent shops (combined)",
+      "cycles": 30,
+      "median_time_in_stock_hours": 20.11,
+      "gone_within_1_hour_pct": 23.3,
+      "gone_within_24_hours_pct": 56.7
+    }
+  ],
+  "categories": [
+    {
+      "category": "Hobonichi Weeks & Weeks Mega",
+      "restocks": 71,
+      "cycles": 62,
+      "median_time_in_stock_hours": 1.5,
+      "median_reported": "1.5 h",
+      "gone_within_1_hour_pct": 43.5
+    },
+    {
+      "category": "Hobonichi covers",
+      "restocks": 17,
+      "cycles": 15,
+      "median_time_in_stock_hours": 3.5,
+      "median_reported": "3.5 h",
+      "gone_within_1_hour_pct": 33.3
+    },
+    {
+      "category": "Dot grid journals",
+      "restocks": 17,
+      "cycles": 11,
+      "median_time_in_stock_hours": 15.5,
+      "median_reported": "15.5 h",
+      "gone_within_1_hour_pct": 0.0
+    },
+    {
+      "category": "Hobonichi HON",
+      "restocks": 5,
+      "cycles": 5,
+      "median_time_in_stock_hours": null,
+      "median_reported": "too few cycles to report",
+      "gone_within_1_hour_pct": null
+    },
+    {
+      "category": "Hobonichi books & calendars",
+      "restocks": 0,
+      "cycles": 1,
+      "median_time_in_stock_hours": null,
+      "median_reported": "too few cycles to report",
+      "gone_within_1_hour_pct": null
+    }
+  ],
+  "fastest_products_min_3_cycles": [
+    {
+      "product": "Weeks · tanakadaisuke: Starlight",
+      "cycles": 7,
+      "median_time_in_stock_hours": 0.5,
+      "median_reported": "30 min",
+      "fastest_sellout_hours": 0.12,
+      "fastest_sellout_reported": "under 30 min"
+    },
+    {
+      "product": "A5 cover · Glow: Chianti",
+      "cycles": 4,
+      "median_time_in_stock_hours": 0.83,
+      "median_reported": "50 min",
+      "fastest_sellout_hours": 0.5,
+      "fastest_sellout_reported": "30 min"
+    },
+    {
+      "product": "Weeks · Moomin: A Day in the Life of Snufkin",
+      "cycles": 13,
+      "median_time_in_stock_hours": 1.0,
+      "median_reported": "1 h",
+      "fastest_sellout_hours": 0.5,
+      "fastest_sellout_reported": "under 30 min"
+    },
+    {
+      "product": "Weeks · Moomin: At the Table",
+      "cycles": 11,
+      "median_time_in_stock_hours": 1.88,
+      "median_reported": "1.9 h",
+      "fastest_sellout_hours": 0.5,
+      "fastest_sellout_reported": "under 30 min"
+    },
+    {
+      "product": "Weeks · Shirt Fabric: Graph Plaid",
+      "cycles": 9,
+      "median_time_in_stock_hours": 2.5,
+      "median_reported": "2.5 h",
+      "fastest_sellout_hours": 0.41,
+      "fastest_sellout_reported": "under 30 min"
+    },
+    {
+      "product": "Weeks · Leather: Forest Green",
+      "cycles": 4,
+      "median_time_in_stock_hours": 2.75,
+      "median_reported": "2.75 h",
+      "fastest_sellout_hours": 0.41,
+      "fastest_sellout_reported": "under 30 min"
+    },
+    {
+      "product": "Storybook in Plum · dot grid",
+      "cycles": 4,
+      "median_time_in_stock_hours": 3.0,
+      "median_reported": "3 h",
+      "fastest_sellout_hours": 1.9,
+      "fastest_sellout_reported": "1.9 h"
+    },
+    {
+      "product": "A6 cover · Yoshie Watanabe: Petit Bloom",
+      "cycles": 5,
+      "median_time_in_stock_hours": 3.5,
+      "median_reported": "3.5 h",
+      "fastest_sellout_hours": 1.5,
+      "fastest_sellout_reported": "1.5 h"
+    },
+    {
+      "product": "Songbird in Blue · dot grid",
+      "cycles": 3,
+      "median_time_in_stock_hours": 17.99,
+      "median_reported": "18 h",
+      "fastest_sellout_hours": 15.49,
+      "fastest_sellout_reported": "15.5 h"
+    }
+  ],
+  "top_fastest_sellout_item": {
+    "product": "Weeks · tanakadaisuke: Starlight",
+    "cycles": 7,
+    "median_time_in_stock_hours": 0.5,
+    "median_reported": "30 min",
+    "fastest_sellout_hours": 0.12,
+    "fastest_sellout_reported": "under 30 min"
+  },
+  "restock_count_leaders": [
+    {
+      "product": "Weeks · Moomin: A Day in the Life of Snufkin",
+      "restocks": 14
+    },
+    {
+      "product": "Weeks · Shirt Fabric: Graph Plaid",
+      "restocks": 11
+    },
+    {
+      "product": "Weeks · Moomin: At the Table",
+      "restocks": 11
+    }
+  ],
+  "notes": [
+    "Shares are cumulative.",
+    "A cycle is a restock followed by the next change away from in stock on the same listing. In the public log, the 94 November cycles are the completed cycles whose sellout was detected in November 2026 (UTC); one of them began on Oct 26, 2026.",
+    "Times are accurate to within about +/-30 minutes. Cycles detected less than 30 minutes apart are reported as \"under 30 minutes\".",
+    "Store groups carry different product mixes, so the comparison is between groups, not identical items. Independent shops are shown only as a group, never ranked against each other.",
+    "Early-November checks were less frequent; 338 of 350 November events were recorded Nov 10-30.",
+    "72 historical November events were later removed from the public log (per the report coverage note).",
+    "Category is derived from the product type in https://stationerydropwatch.com/data/stock.json, matched by product listing."
+  ]
+}

@@ -1,0 +1,58 @@
+table,metric,group,value,unit,n,n_unit,reported_as
+overall,status_changes,all,350,events,,,
+overall,restocks_detected,all,110,restocks,,,
+overall,restock_to_sellout_cycles,all,94,cycles,,,
+overall,listings_in_cycles,all,43,listings,,,
+overall,median_time_in_stock,all,2.75,hours,,,
+overall,mean_time_in_stock,all,27.6,hours,,,
+overall,status_changes_nov_10_to_30,all,338,events,,,
+sellout_speed,share_sold_out,1 hour or less,35.1,percent,33,cycles,
+sellout_speed,share_sold_out,4 hours or less,60.6,percent,57,cycles,
+sellout_speed,share_sold_out,24 hours or less,80.9,percent,76,cycles,
+store_groups,median_time_in_stock,Official brand stores,1.95,hours,64,cycles,
+store_groups,gone_within_1_hour,Official brand stores,40.6,percent,64,cycles,
+store_groups,gone_within_24_hours,Official brand stores,92.2,percent,64,cycles,
+store_groups,median_time_in_stock,Independent shops (combined),20.11,hours,30,cycles,
+store_groups,gone_within_1_hour,Independent shops (combined),23.3,percent,30,cycles,
+store_groups,gone_within_24_hours,Independent shops (combined),56.7,percent,30,cycles,
+categories,restocks,Hobonichi Weeks & Weeks Mega,71,restocks,,,
+categories,cycles,Hobonichi Weeks & Weeks Mega,62,cycles,,,
+categories,median_time_in_stock,Hobonichi Weeks & Weeks Mega,1.5,hours,62,cycles,1.5 h
+categories,gone_within_1_hour,Hobonichi Weeks & Weeks Mega,43.5,percent,62,cycles,
+categories,restocks,Hobonichi covers,17,restocks,,,
+categories,cycles,Hobonichi covers,15,cycles,,,
+categories,median_time_in_stock,Hobonichi covers,3.5,hours,15,cycles,3.5 h
+categories,gone_within_1_hour,Hobonichi covers,33.3,percent,15,cycles,
+categories,restocks,Dot grid journals,17,restocks,,,
+categories,cycles,Dot grid journals,11,cycles,,,
+categories,median_time_in_stock,Dot grid journals,15.5,hours,11,cycles,15.5 h
+categories,gone_within_1_hour,Dot grid journals,0.0,percent,11,cycles,
+categories,restocks,Hobonichi HON,5,restocks,,,
+categories,cycles,Hobonichi HON,5,cycles,,,
+categories,median_time_in_stock,Hobonichi HON,,hours,5,cycles,too few cycles to report
+categories,gone_within_1_hour,Hobonichi HON,,percent,5,cycles,too few cycles to report
+categories,restocks,Hobonichi books & calendars,0,restocks,,,
+categories,cycles,Hobonichi books & calendars,1,cycles,,,
+categories,median_time_in_stock,Hobonichi books & calendars,,hours,1,cycles,too few cycles to report
+categories,gone_within_1_hour,Hobonichi books & calendars,,percent,1,cycles,too few cycles to report
+fastest_products,median_time_in_stock,Weeks · tanakadaisuke: Starlight,0.5,hours,7,cycles,30 min
+fastest_products,fastest_sellout,Weeks · tanakadaisuke: Starlight,0.12,hours,7,cycles,under 30 min
+fastest_products,median_time_in_stock,A5 cover · Glow: Chianti,0.83,hours,4,cycles,50 min
+fastest_products,fastest_sellout,A5 cover · Glow: Chianti,0.5,hours,4,cycles,30 min
+fastest_products,median_time_in_stock,Weeks · Moomin: A Day in the Life of Snufkin,1.0,hours,13,cycles,1 h
+fastest_products,fastest_sellout,Weeks · Moomin: A Day in the Life of Snufkin,0.5,hours,13,cycles,under 30 min
+fastest_products,median_time_in_stock,Weeks · Moomin: At the Table,1.88,hours,11,cycles,1.9 h
+fastest_products,fastest_sellout,Weeks · Moomin: At the Table,0.5,hours,11,cycles,under 30 min
+fastest_products,median_time_in_stock,Weeks · Shirt Fabric: Graph Plaid,2.5,hours,9,cycles,2.5 h
+fastest_products,fastest_sellout,Weeks · Shirt Fabric: Graph Plaid,0.41,hours,9,cycles,under 30 min
+fastest_products,median_time_in_stock,Weeks · Leather: Forest Green,2.75,hours,4,cycles,2.75 h
+fastest_products,fastest_sellout,Weeks · Leather: Forest Green,0.41,hours,4,cycles,under 30 min
+fastest_products,median_time_in_stock,Storybook in Plum · dot grid,3.0,hours,4,cycles,3 h
+fastest_products,fastest_sellout,Storybook in Plum · dot grid,1.9,hours,4,cycles,1.9 h
+fastest_products,median_time_in_stock,A6 cover · Yoshie Watanabe: Petit Bloom,3.5,hours,5,cycles,3.5 h
+fastest_products,fastest_sellout,A6 cover · Yoshie Watanabe: Petit Bloom,1.5,hours,5,cycles,1.5 h
+fastest_products,median_time_in_stock,Songbird in Blue · dot grid,17.99,hours,3,cycles,18 h
+fastest_products,fastest_sellout,Songbird in Blue · dot grid,15.49,hours,3,cycles,15.5 h
+restock_count_leaders,restocks,Weeks · Moomin: A Day in the Life of Snufkin,14,restocks,,,
+restock_count_leaders,restocks,Weeks · Shirt Fabric: Graph Plaid,11,restocks,,,
+restock_count_leaders,restocks,Weeks · Moomin: At the Table,11,restocks,,,

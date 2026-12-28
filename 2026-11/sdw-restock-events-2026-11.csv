@@ -1,0 +1,351 @@
+event_at_utc,store_label,store_group,product_label,category,status_from,status_to,is_restock
+2026-11-02T01:16:49+00:00,Indie Retailer 12,independent_shop,Weeks Mega · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-02T05:13:59+00:00,Indie Retailer 14,independent_shop,Dotted Journal Pro · A5 160gsm · Charcoal,Dot grid journals,in_stock,sold_out,false
+2026-11-03T04:58:49+00:00,Indie Retailer 4,independent_shop,Weeks · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,preorder,in_stock,true
+2026-11-03T04:58:51+00:00,Indie Retailer 4,independent_shop,Weeks · Colors: Canaria Yellow,Hobonichi Weeks & Weeks Mega,preorder,in_stock,true
+2026-11-03T04:58:54+00:00,Indie Retailer 4,independent_shop,Weeks Mega · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,preorder,in_stock,true
+2026-11-03T04:58:59+00:00,Indie Retailer 4,independent_shop,Hobonichi Techo Weeks - Colors: Pink Sapphire,Hobonichi Weeks & Weeks Mega,preorder,in_stock,true
+2026-11-04T05:18:15+00:00,Indie Retailer 14,independent_shop,Dotted Journal Pro · A5 160gsm · Charcoal,Dot grid journals,sold_out,in_stock,true
+2026-11-05T23:39:42+00:00,Official Store 3,official_brand_store,Bullet Journal Edition 2 · Black,Dot grid journals,in_stock,sold_out,false
+2026-11-06T17:18:40+00:00,Official Store 3,official_brand_store,Bullet Journal Edition 2 · Black,Dot grid journals,sold_out,in_stock,true
+2026-11-06T23:17:52+00:00,Indie Retailer 4,independent_shop,Hobonichi Techo Weeks - Colors: Pink Sapphire,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-07T18:17:45+00:00,Indie Retailer 7,independent_shop,Original A6 book (Japanese),Hobonichi books & calendars,in_stock,sold_out,false
+2026-11-09T23:48:26+00:00,Indie Retailer 7,independent_shop,HON A6 · Slash (Navy) (Japanese),Hobonichi HON,in_stock,sold_out,false
+2026-11-10T16:17:44+00:00,Official Store 1,official_brand_store,Weeks Mega · Bow & Tie: Sheep Sheep Sheep,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-10T16:18:21+00:00,Indie Retailer 1,independent_shop,Weeks · Colors: Sea Glass,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-10T16:18:24+00:00,Indie Retailer 1,independent_shop,Weeks · V&A: Welcome to the V&A,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-10T16:18:26+00:00,Indie Retailer 1,independent_shop,Weeks · V&A: Leicester,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-10T16:18:29+00:00,Indie Retailer 1,independent_shop,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-10T16:18:31+00:00,Indie Retailer 1,independent_shop,Weeks · Paper Series: Frosty Jade,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-10T16:18:34+00:00,Indie Retailer 1,independent_shop,Weeks · Liberty Fabrics: Floral Remedy,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-10T16:18:37+00:00,Indie Retailer 1,independent_shop,HON A5 · Slash (Navy),Hobonichi HON,sold_out,in_stock,true
+2026-11-10T16:18:39+00:00,Indie Retailer 1,independent_shop,HON A6 · Slash (Navy),Hobonichi HON,sold_out,in_stock,true
+2026-11-10T16:19:06+00:00,Indie Retailer 1,independent_shop,Weeks · Leather: Forest Green,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-10T16:19:14+00:00,Indie Retailer 1,independent_shop,Weeks Mega · Colors: Poppy Red,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-10T16:43:15+00:00,Indie Retailer 1,independent_shop,Weeks · V&A: Welcome to the V&A,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-10T16:43:17+00:00,Indie Retailer 1,independent_shop,Weeks · V&A: Leicester,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-10T16:43:20+00:00,Indie Retailer 1,independent_shop,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-10T16:43:25+00:00,Indie Retailer 1,independent_shop,Weeks · Liberty Fabrics: Floral Remedy,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-10T16:43:57+00:00,Indie Retailer 1,independent_shop,Weeks · Leather: Forest Green,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-10T17:18:17+00:00,Indie Retailer 1,independent_shop,Weeks · Colors: Sea Glass,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-10T17:18:54+00:00,Indie Retailer 1,independent_shop,A6 cover · mina perhonen: felice (Blue),Hobonichi covers,sold_out,in_stock,true
+2026-11-10T20:48:32+00:00,Indie Retailer 1,independent_shop,Weeks · Paper Series: Frosty Jade,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-10T22:47:41+00:00,Official Store 1,official_brand_store,Weeks Mega · Bow & Tie: Sheep Sheep Sheep,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-11T12:19:58+00:00,Indie Retailer 8,independent_shop,A6 cover · mina perhonen: felice (Blue),Hobonichi covers,sold_out,in_stock,true
+2026-11-11T15:49:10+00:00,Indie Retailer 1,independent_shop,Weeks Mega · Colors: Poppy Red,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-11T15:49:40+00:00,Indie Retailer 3,independent_shop,Weeks Mega · Colors: Canaria Yellow,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-12T01:10:28+00:00,Indie Retailer 3,independent_shop,HON A5 · Slash (Navy),Hobonichi HON,in_stock,sold_out,false
+2026-11-12T15:48:30+00:00,Indie Retailer 1,independent_shop,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-12T18:18:25+00:00,Indie Retailer 1,independent_shop,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-12T19:19:25+00:00,Indie Retailer 3,independent_shop,A6 cover · Yumi Kitagishi: White Cat House,Hobonichi covers,sold_out,in_stock,true
+2026-11-12T21:17:54+00:00,Indie Retailer 7,independent_shop,Weeks · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-12T21:49:43+00:00,Indie Retailer 3,independent_shop,Weeks Mega · Colors: Poppy Red,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-12T23:18:14+00:00,Indie Retailer 3,independent_shop,Original A6 book (English),Hobonichi books & calendars,in_stock,sold_out,false
+2026-11-13T00:18:36+00:00,Indie Retailer 1,independent_shop,HON A5 · Slash (Navy),Hobonichi HON,in_stock,sold_out,false
+2026-11-13T18:17:56+00:00,Official Store 1,official_brand_store,Weeks · Leather: Forest Green,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-13T19:17:57+00:00,Official Store 1,official_brand_store,Weeks · Leather: Forest Green,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-13T21:18:21+00:00,Indie Retailer 3,independent_shop,Weeks · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-14T08:17:40+00:00,Official Store 1,official_brand_store,Weeks · Leather: Forest Green,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-14T08:47:43+00:00,Official Store 1,official_brand_store,Weeks · Leather: Forest Green,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-14T13:17:43+00:00,Official Store 1,official_brand_store,Weeks · Leather: Forest Green,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-14T14:17:51+00:00,Official Store 1,official_brand_store,Weeks · Leather: Forest Green,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-14T15:17:41+00:00,Official Store 1,official_brand_store,Weeks · Leather: Forest Green,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-14T16:49:45+00:00,Indie Retailer 3,independent_shop,Weeks Mega · Colors: Pink Sapphire,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-14T18:17:42+00:00,Indie Retailer 12,independent_shop,Weeks · Yumi Kitagishi: White Cat Wallpaper,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-14T18:47:47+00:00,Indie Retailer 1,independent_shop,Weeks · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-14T18:50:34+00:00,Indie Retailer 13,independent_shop,Weeks Mega · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-14T19:12:03+00:00,Indie Retailer 1,independent_shop,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-14T21:18:29+00:00,Indie Retailer 1,independent_shop,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-14T23:48:17+00:00,Indie Retailer 3,independent_shop,Original A6 book (Japanese),Hobonichi books & calendars,in_stock,sold_out,false
+2026-11-15T01:08:43+00:00,Indie Retailer 1,independent_shop,HON A6 · Slash (Navy),Hobonichi HON,in_stock,sold_out,false
+2026-11-15T01:47:47+00:00,Indie Retailer 9,independent_shop,Weeks · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-15T18:17:40+00:00,Indie Retailer 4,independent_shop,Weeks · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-15T20:49:12+00:00,Indie Retailer 2,independent_shop,Weeks Mega · Colors: Pink Sapphire,Hobonichi Weeks & Weeks Mega,in_stock,coming_soon,false
+2026-11-15T23:32:08+00:00,Indie Retailer 17,independent_shop,Weeks Mega · Colors: Sea Glass,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-16T00:17:58+00:00,Indie Retailer 9,independent_shop,Weeks Mega · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-16T06:47:40+00:00,Official Store 1,official_brand_store,Weeks Mega · Bow & Tie: Sheep Sheep Sheep,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-16T10:17:43+00:00,Official Store 1,official_brand_store,Weeks Mega · Bow & Tie: Sheep Sheep Sheep,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-16T13:47:51+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-16T14:17:44+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-16T17:21:48+00:00,Official Store 2,official_brand_store,Cozy Critters · B5 dot grid · preorder,Dot grid journals,preorder,sold_out,false
+2026-11-16T17:21:53+00:00,Official Store 2,official_brand_store,Cozy Critters · 8x8 dot grid · preorder,Dot grid journals,preorder,sold_out,false
+2026-11-16T17:21:58+00:00,Official Store 2,official_brand_store,Cozy Critters · A5 dot grid · preorder,Dot grid journals,preorder,sold_out,false
+2026-11-16T17:22:03+00:00,Official Store 2,official_brand_store,Cozy Critters · TN dot grid · preorder,Dot grid journals,preorder,sold_out,false
+2026-11-16T17:22:08+00:00,Official Store 2,official_brand_store,Cozy Critters · B6 dot grid · preorder,Dot grid journals,preorder,sold_out,false
+2026-11-16T17:22:14+00:00,Official Store 2,official_brand_store,Cozy Critters · pocket dot grid · preorder,Dot grid journals,preorder,sold_out,false
+2026-11-16T17:22:39+00:00,Official Store 2,official_brand_store,Stag · B6 dot grid · preorder,Dot grid journals,preorder,sold_out,false
+2026-11-16T17:22:55+00:00,Official Store 2,official_brand_store,Winter Train · 8x8 dot grid · preorder,Dot grid journals,preorder,sold_out,false
+2026-11-16T21:18:23+00:00,Indie Retailer 8,independent_shop,A6 cover · mina perhonen: felice (Blue),Hobonichi covers,in_stock,sold_out,false
+2026-11-17T03:17:51+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-17T03:47:54+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-17T03:57:34+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-17T04:04:56+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-17T04:17:53+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-17T05:17:46+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-17T05:47:46+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-17T06:47:40+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-17T07:17:41+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-17T07:47:50+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-17T13:28:51+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-17T14:17:41+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-17T15:17:40+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-17T15:47:41+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-17T16:17:43+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-17T16:17:43+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-17T16:47:43+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-17T16:47:43+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-17T17:17:43+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-17T18:17:42+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-17T19:48:00+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-17T20:17:45+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T02:47:41+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T03:17:41+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T05:25:08+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T05:47:38+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T06:47:40+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T07:47:42+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T09:47:42+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T09:47:42+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T10:17:42+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T10:47:45+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T11:47:44+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T12:24:59+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T12:50:16+00:00,Official Store 3,official_brand_store,Bullet Journal Edition 2 · Purple26,Dot grid journals,sold_out,in_stock,true
+2026-11-18T13:20:08+00:00,Official Store 3,official_brand_store,Medium (A5) 120G · dotted · Black,Dot grid journals,sold_out,in_stock,true
+2026-11-18T13:47:55+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T14:17:38+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T14:17:38+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T15:17:47+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T15:19:50+00:00,Indie Retailer 15,independent_shop,Leuchtturm1917 · Bullet Journal Edition 2,Dot grid journals,in_stock,sold_out,false
+2026-11-18T15:47:41+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T15:47:41+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T16:47:42+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T16:47:42+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T17:17:43+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T17:47:42+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T18:17:41+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T19:17:44+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T20:17:43+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T20:17:43+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T20:47:48+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T20:47:48+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T21:47:48+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T21:47:48+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-18T22:17:44+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-18T22:47:44+00:00,Official Store 1,official_brand_store,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-19T00:17:43+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-19T00:47:56+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-19T01:24:11+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-19T02:17:40+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-19T16:17:43+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-19T16:17:43+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-19T16:19:33+00:00,Indie Retailer 3,independent_shop,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-19T16:47:42+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-19T16:47:42+00:00,Official Store 1,official_brand_store,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-19T17:17:45+00:00,Official Store 1,official_brand_store,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-19T17:17:45+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-19T17:48:32+00:00,Indie Retailer 1,independent_shop,Weeks · Liberty Fabrics: Floral Remedy,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-19T17:49:12+00:00,Indie Retailer 1,independent_shop,Weeks · Bow & Tie: Sheep Sheep Sheep,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-19T17:50:58+00:00,Indie Retailer 8,independent_shop,Weeks Mega · Colors: Canaria Yellow,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-19T18:49:14+00:00,Indie Retailer 1,independent_shop,Weeks · Bow & Tie: Sheep Sheep Sheep,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-19T19:20:23+00:00,Indie Retailer 1,independent_shop,Weeks · Liberty Fabrics: Floral Remedy,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-20T00:22:18+00:00,Official Store 2,official_brand_store,Majestic Skies · A5 dot grid,Dot grid journals,sold_out,in_stock,true
+2026-11-20T00:22:49+00:00,Official Store 2,official_brand_store,Majestic Skies · B5 dot grid,Dot grid journals,sold_out,in_stock,true
+2026-11-20T00:22:52+00:00,Official Store 2,official_brand_store,Majestic Skies · square dot grid,Dot grid journals,sold_out,in_stock,true
+2026-11-20T02:20:24+00:00,Official Store 2,official_brand_store,Songbird in Blue · letter dot grid,Dot grid journals,sold_out,in_stock,true
+2026-11-20T02:50:31+00:00,Official Store 2,official_brand_store,Songbird in Blue · square dot grid,Dot grid journals,sold_out,in_stock,true
+2026-11-20T02:53:22+00:00,Official Store 2,official_brand_store,Storybook in Plum · B5 dot grid,Dot grid journals,sold_out,in_stock,true
+2026-11-20T05:08:02+00:00,Indie Retailer 2,independent_shop,Weeks · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:04+00:00,Indie Retailer 2,independent_shop,Weeks · Colors: Canaria Yellow,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:07+00:00,Indie Retailer 2,independent_shop,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:09+00:00,Indie Retailer 2,independent_shop,Weeks · Yumi Kitagishi: White Cat Wallpaper,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:12+00:00,Indie Retailer 2,independent_shop,Weeks Mega · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:15+00:00,Indie Retailer 2,independent_shop,Weeks Mega · Bow & Tie: Candy Dream,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:20+00:00,Indie Retailer 2,independent_shop,Weeks · tanakadaisuke: Starlight,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:22+00:00,Indie Retailer 2,independent_shop,Weeks · Colors: Pink Sapphire,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:25+00:00,Indie Retailer 2,independent_shop,Weeks · Colors: Sea Glass,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:28+00:00,Indie Retailer 2,independent_shop,Weeks · V&A: Welcome to the V&A,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:30+00:00,Indie Retailer 2,independent_shop,Weeks · V&A: Leicester,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:33+00:00,Indie Retailer 2,independent_shop,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:35+00:00,Indie Retailer 2,independent_shop,Weeks · Paper Series: Frosty Jade,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:38+00:00,Indie Retailer 2,independent_shop,Weeks · Liberty Fabrics: Floral Remedy,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:41+00:00,Indie Retailer 2,independent_shop,"Weeks · Akiko Miyakoshi: Once, in Spring",Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:08:46+00:00,Indie Retailer 2,independent_shop,HON A5 · Slash (Navy),Hobonichi HON,coming_soon,sold_out,false
+2026-11-20T05:08:54+00:00,Indie Retailer 2,independent_shop,HON A6 · Bow & Tie: Sheep Sheep Sheep,Hobonichi HON,coming_soon,sold_out,false
+2026-11-20T05:08:56+00:00,Indie Retailer 2,independent_shop,A6 cover · beautiful people: Nothing to Hide (Green),Hobonichi covers,coming_soon,sold_out,false
+2026-11-20T05:08:59+00:00,Indie Retailer 2,independent_shop,A5 cover · beautiful people: Nothing to Hide (Pink),Hobonichi covers,coming_soon,sold_out,false
+2026-11-20T05:09:01+00:00,Indie Retailer 2,independent_shop,Weeks cover · beautiful people: Nothing to Hide (Yellow),Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:09:04+00:00,Indie Retailer 2,independent_shop,A6 cover · Yumi Kitagishi: White Cat House,Hobonichi covers,coming_soon,sold_out,false
+2026-11-20T05:09:09+00:00,Indie Retailer 2,independent_shop,A6 cover · mina perhonen: felice (Blue),Hobonichi covers,coming_soon,sold_out,false
+2026-11-20T05:09:12+00:00,Indie Retailer 2,independent_shop,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:09:14+00:00,Indie Retailer 2,independent_shop,Weeks · Bow & Tie: Sheep Sheep Sheep,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:09:17+00:00,Indie Retailer 2,independent_shop,Weeks · Leather: Forest Green,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:09:19+00:00,Indie Retailer 2,independent_shop,Weeks Mega · Colors: Sea Glass,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:09:22+00:00,Indie Retailer 2,independent_shop,Weeks Mega · Colors: Canaria Yellow,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:09:25+00:00,Indie Retailer 2,independent_shop,Weeks Mega · Colors: Poppy Red,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:09:27+00:00,Indie Retailer 2,independent_shop,Weeks Mega · Colors: Pink Sapphire,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T05:09:30+00:00,Indie Retailer 2,independent_shop,Weeks Mega · Bow & Tie: Sheep Sheep Sheep,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-20T15:19:02+00:00,Indie Retailer 4,independent_shop,Weeks Mega · Colors: Sea Glass,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-20T15:19:47+00:00,Official Store 2,official_brand_store,Storybook in Navy · B5 white dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-20T15:50:07+00:00,Official Store 2,official_brand_store,Storybook in Navy · 8x8 white dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-20T17:17:45+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-20T17:49:22+00:00,Indie Retailer 3,independent_shop,Weeks Mega · Bow & Tie: Candy Dream,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-20T17:49:54+00:00,Official Store 2,official_brand_store,Majestic Skies · A5 dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-20T17:50:18+00:00,Official Store 2,official_brand_store,Storybook in Plum · B5 dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-20T18:17:40+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-20T18:19:47+00:00,Official Store 2,official_brand_store,Songbird in Blue · B5 dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-20T18:19:57+00:00,Official Store 2,official_brand_store,Songbird in Blue · square dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-20T18:20:07+00:00,Official Store 2,official_brand_store,Winter Train · B6 dot grid · ships now,Dot grid journals,in_stock,sold_out,false
+2026-11-20T19:20:03+00:00,Official Store 2,official_brand_store,Apothecary Shelf (Halloween 2026) · 8x8 white dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-20T20:19:19+00:00,Indie Retailer 3,independent_shop,Weeks Mega · Bow & Tie: Candy Dream,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-20T20:19:57+00:00,Official Store 2,official_brand_store,Songbird in Blue · letter dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-20T20:49:02+00:00,Indie Retailer 3,independent_shop,A6 cover · Yumi Kitagishi: White Cat House,Hobonichi covers,in_stock,sold_out,false
+2026-11-20T21:19:08+00:00,Indie Retailer 4,independent_shop,Weeks Mega · Colors: Poppy Red,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-20T21:48:09+00:00,Indie Retailer 1,independent_shop,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-21T00:48:22+00:00,Indie Retailer 3,independent_shop,Weeks · Yumi Kitagishi: White Cat Wallpaper,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-21T01:20:24+00:00,Indie Retailer 13,independent_shop,Weeks Mega · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-21T04:50:04+00:00,Official Store 2,official_brand_store,Songbird in Blue · TN dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-21T08:50:12+00:00,Official Store 2,official_brand_store,Songbird in Beige · A5 dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-21T13:17:39+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-21T13:47:48+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-21T13:48:21+00:00,Indie Retailer 3,independent_shop,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-21T13:49:25+00:00,Indie Retailer 3,independent_shop,Weeks Mega · Bow & Tie: Candy Dream,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-21T15:20:03+00:00,Official Store 2,official_brand_store,Storybook in Navy · pocket white dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-21T20:09:27+00:00,Indie Retailer 5,independent_shop,HON A5 · Slash (Navy),Hobonichi HON,in_stock,sold_out,false
+2026-11-21T21:20:23+00:00,Official Store 2,official_brand_store,A5 Notepad Refill · kraft dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-22T00:20:13+00:00,Official Store 2,official_brand_store,Storybook in Plum · B6 dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-22T13:51:18+00:00,Official Store 2,official_brand_store,Winter Train · B5 dot grid · ships now,Dot grid journals,in_stock,sold_out,false
+2026-11-22T16:51:10+00:00,Official Store 2,official_brand_store,Apothecary Shelf (Halloween 2026) · A5 white dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-22T18:19:58+00:00,Indie Retailer 3,independent_shop,A6 cover · Colors: Bordeaux Terracotta,Hobonichi covers,in_stock,sold_out,false
+2026-11-22T18:47:49+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-22T19:47:43+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-22T22:17:42+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-22T23:17:44+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-22T23:47:42+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-23T00:51:29+00:00,Official Store 2,official_brand_store,A5 Soft Cover Refill Notebook · ivory dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-23T01:17:44+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-23T01:21:11+00:00,Official Store 2,official_brand_store,Cozy Critters · TN dot grid · ships now,Dot grid journals,in_stock,sold_out,false
+2026-11-23T06:18:02+00:00,Indie Retailer 7,independent_shop,Weeks · Colors: Canaria Yellow,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-23T07:47:42+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-23T13:21:23+00:00,Official Store 2,official_brand_store,Songbird in Blue · letter dot grid,Dot grid journals,sold_out,in_stock,true
+2026-11-23T14:20:32+00:00,Indie Retailer 10,independent_shop,Planner A6 book (English),Hobonichi books & calendars,preorder,sold_out,false
+2026-11-23T14:21:43+00:00,Official Store 2,official_brand_store,Storybook in Plum · B5 dot grid,Dot grid journals,sold_out,in_stock,true
+2026-11-23T14:21:43+00:00,Official Store 2,official_brand_store,Storybook in Plum · 8x8 dot grid,Dot grid journals,sold_out,in_stock,true
+2026-11-23T14:21:43+00:00,Official Store 2,official_brand_store,Storybook in Plum · B6 dot grid,Dot grid journals,sold_out,in_stock,true
+2026-11-23T15:17:43+00:00,Indie Retailer 4,independent_shop,Weeks · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-23T16:15:25+00:00,Official Store 2,official_brand_store,Storybook in Plum · B6 dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-23T17:21:49+00:00,Official Store 2,official_brand_store,Storybook in Plum · B5 dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-23T17:21:49+00:00,Official Store 2,official_brand_store,Storybook in Plum · 8x8 dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-23T20:47:43+00:00,Indie Retailer 4,independent_shop,Weeks · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-23T21:18:36+00:00,Indie Retailer 1,independent_shop,HON A5 · Slash (Navy),Hobonichi HON,sold_out,in_stock,true
+2026-11-23T21:18:38+00:00,Indie Retailer 1,independent_shop,HON A6 · Slash (Navy),Hobonichi HON,sold_out,in_stock,true
+2026-11-23T21:19:36+00:00,Indie Retailer 1,independent_shop,A6 cover · Colors: Bordeaux Terracotta,Hobonichi covers,sold_out,in_stock,true
+2026-11-23T21:19:57+00:00,Indie Retailer 1,independent_shop,A5 cover · Akiko Miyakoshi: An Airport at Night,Hobonichi covers,sold_out,in_stock,true
+2026-11-23T21:20:13+00:00,Indie Retailer 1,independent_shop,A5 cover · tanakadaisuke: White Handkerchief Diary,Hobonichi covers,sold_out,in_stock,true
+2026-11-23T21:21:29+00:00,Official Store 2,official_brand_store,Apothecary Shelf (Halloween 2026) · A5 black dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-23T21:48:48+00:00,Indie Retailer 1,independent_shop,A5 cover · beautiful people: Nothing to Hide (Pink),Hobonichi covers,sold_out,in_stock,true
+2026-11-23T22:18:46+00:00,Indie Retailer 1,independent_shop,A5 cover · beautiful people: Nothing to Hide (Pink),Hobonichi covers,in_stock,sold_out,false
+2026-11-23T22:41:42+00:00,Indie Retailer 13,independent_shop,Weeks Mega · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-24T02:16:01+00:00,Official Store 1,official_brand_store,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-24T07:51:19+00:00,Indie Retailer 6,independent_shop,Weeks · Colors: Sea Glass,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-24T10:17:46+00:00,Official Store 1,official_brand_store,A6 cover · Colors: Blue Parasol,Hobonichi covers,in_stock,sold_out,false
+2026-11-24T10:51:07+00:00,Indie Retailer 16,independent_shop,Cousin A5 book (English),Hobonichi books & calendars,in_stock,sold_out,false
+2026-11-24T13:50:47+00:00,Indie Retailer 8,independent_shop,Weeks cover · minä perhonen: felice (Blue),Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-24T14:18:19+00:00,Indie Retailer 15,independent_shop,Leuchtturm1917 · Bullet Journal Edition 2,Dot grid journals,sold_out,in_stock,true
+2026-11-24T16:48:31+00:00,Indie Retailer 2,independent_shop,Weeks · Hiroko Kubota: Meteor Shower in the Light Blue Forest,Hobonichi Weeks & Weeks Mega,in_stock,coming_soon,false
+2026-11-24T17:48:30+00:00,Indie Retailer 2,independent_shop,Weeks · Hiroko Kubota: Meteor Shower in the Light Blue Forest,Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-24T18:25:11+00:00,Indie Retailer 5,independent_shop,Weeks Mega · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-24T18:41:11+00:00,Indie Retailer 9,independent_shop,Leuchtturm1917 · Bullet Journal Edition 2,Dot grid journals,in_stock,sold_out,false
+2026-11-24T20:03:30+00:00,Indie Retailer 1,independent_shop,A5 cover · Akiko Miyakoshi: An Airport at Night,Hobonichi covers,in_stock,sold_out,false
+2026-11-24T23:19:21+00:00,Indie Retailer 3,independent_shop,A6 cover · Akiko Miyakoshi: An Airport at Night,Hobonichi covers,in_stock,sold_out,false
+2026-11-25T00:06:47+00:00,Indie Retailer 12,independent_shop,Weeks Mega · Bow & Tie: Candy Dream,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-25T02:17:43+00:00,Official Store 1,official_brand_store,Weeks · Leather: Forest Green,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-25T02:17:43+00:00,Official Store 1,official_brand_store,A5 cover · Glow: Chianti,Hobonichi covers,sold_out,in_stock,true
+2026-11-25T02:19:45+00:00,Indie Retailer 3,independent_shop,A5 cover · Yumi Kitagishi: White Cat Village,Hobonichi covers,in_stock,sold_out,false
+2026-11-25T02:47:53+00:00,Official Store 1,official_brand_store,A5 cover · Glow: Chianti,Hobonichi covers,in_stock,sold_out,false
+2026-11-25T02:54:59+00:00,Official Store 1,official_brand_store,A5 cover · Glow: Chianti,Hobonichi covers,sold_out,in_stock,true
+2026-11-25T03:47:42+00:00,Official Store 1,official_brand_store,A5 cover · Glow: Chianti,Hobonichi covers,in_stock,sold_out,false
+2026-11-25T04:17:45+00:00,Official Store 1,official_brand_store,A5 cover · PUPPET SUNSUN: S,Hobonichi covers,sold_out,in_stock,true
+2026-11-25T05:17:41+00:00,Official Store 1,official_brand_store,A5 cover · PUPPET SUNSUN: S,Hobonichi covers,in_stock,sold_out,false
+2026-11-25T14:17:44+00:00,Official Store 1,official_brand_store,A5 cover · Glow: Chianti,Hobonichi covers,sold_out,in_stock,true
+2026-11-25T14:21:33+00:00,Official Store 3,official_brand_store,Hardcover Medium (A5) · dotted · Black,Dot grid journals,sold_out,in_stock,true
+2026-11-25T14:21:33+00:00,Official Store 3,official_brand_store,Hardcover Medium (A5) · dotted · Navy,Dot grid journals,sold_out,in_stock,true
+2026-11-25T16:29:07+00:00,Official Store 3,official_brand_store,Hardcover Medium (A5) · dotted · Black,Dot grid journals,in_stock,sold_out,false
+2026-11-25T17:18:34+00:00,Indie Retailer 1,independent_shop,HON A5 · Slash (Navy),Hobonichi HON,in_stock,sold_out,false
+2026-11-25T22:17:44+00:00,Official Store 1,official_brand_store,A5 cover · Glow: Chianti,Hobonichi covers,in_stock,sold_out,false
+2026-11-25T22:20:02+00:00,Indie Retailer 7,independent_shop,Weeks cover · Tragen: Bitter Plaid,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-25T22:21:24+00:00,Indie Retailer 6,independent_shop,"Weeks · Akiko Miyakoshi: Once, in Spring",Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-25T23:17:47+00:00,Official Store 1,official_brand_store,A5 cover · Glow: Chianti,Hobonichi covers,sold_out,in_stock,true
+2026-11-26T00:04:05+00:00,Official Store 1,official_brand_store,A5 cover · Glow: Chianti,Hobonichi covers,in_stock,sold_out,false
+2026-11-26T06:47:40+00:00,Official Store 1,official_brand_store,HON A6 · Bow & Tie: Sheep Sheep Sheep,Hobonichi HON,sold_out,in_stock,true
+2026-11-26T07:17:43+00:00,Official Store 1,official_brand_store,HON A6 · Bow & Tie: Sheep Sheep Sheep,Hobonichi HON,in_stock,sold_out,false
+2026-11-26T13:19:11+00:00,Indie Retailer 4,independent_shop,Weeks Mega · Colors: Pink Sapphire,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-26T17:19:33+00:00,Indie Retailer 8,independent_shop,HON A5 · Slash (Navy),Hobonichi HON,in_stock,sold_out,false
+2026-11-26T20:22:16+00:00,Indie Retailer 6,independent_shop,A6 cover · Akiko Miyakoshi: An Airport at Night,Hobonichi covers,in_stock,sold_out,false
+2026-11-26T21:49:40+00:00,Indie Retailer 7,independent_shop,A5 cover · Colors: Chiffon Greige,Hobonichi covers,in_stock,sold_out,false
+2026-11-26T23:21:59+00:00,Indie Retailer 6,independent_shop,Weeks Mega · Bow & Tie: Sheep Sheep Sheep,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-27T01:50:28+00:00,Indie Retailer 4,independent_shop,Weeks cover · minä perhonen: felice (Blue),Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-27T02:51:36+00:00,Official Store 2,official_brand_store,Majestic Skies · B5 dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-27T02:52:07+00:00,Indie Retailer 6,independent_shop,Weeks Mega · Colors: Poppy Red,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-27T07:51:32+00:00,Indie Retailer 6,independent_shop,HON A5 · Slash (Navy),Hobonichi HON,in_stock,sold_out,false
+2026-11-27T08:52:58+00:00,Indie Retailer 10,independent_shop,"Cousin Avec A5 books, 2-book set (Japanese)",Hobonichi books & calendars,preorder,sold_out,false
+2026-11-27T11:47:59+00:00,Indie Retailer 9,independent_shop,Weeks · Colors: Canaria Yellow,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-27T12:47:53+00:00,Indie Retailer 1,independent_shop,Weeks · Colors: Canaria Yellow,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-27T14:19:13+00:00,Indie Retailer 9,independent_shop,Weeks Mega · Colors: Canaria Yellow,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-27T14:19:56+00:00,Indie Retailer 8,independent_shop,A6 cover · Akiko Miyakoshi: An Airport at Night,Hobonichi covers,in_stock,sold_out,false
+2026-11-27T16:50:34+00:00,Indie Retailer 10,independent_shop,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-27T17:21:39+00:00,Official Store 2,official_brand_store,Cozy Critters · B5 dot grid · ships now,Dot grid journals,in_stock,sold_out,false
+2026-11-27T17:48:12+00:00,Indie Retailer 1,independent_shop,Weeks · Colors: Pink Sapphire,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-27T18:18:17+00:00,Indie Retailer 3,independent_shop,Cousin A5 book (English),Hobonichi books & calendars,in_stock,sold_out,false
+2026-11-27T18:49:22+00:00,Indie Retailer 1,independent_shop,Weeks Mega · Colors: Pink Sapphire,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-27T18:49:37+00:00,Indie Retailer 1,independent_shop,A6 cover · Colors: Bordeaux Terracotta,Hobonichi covers,in_stock,sold_out,false
+2026-11-27T21:49:57+00:00,Indie Retailer 7,independent_shop,Weeks cover · Tragen: Bitter Plaid,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-27T21:50:35+00:00,Indie Retailer 5,independent_shop,Weeks · Hiroko Kubota: Meteor Shower in the Light Blue Forest,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-27T22:21:00+00:00,Indie Retailer 16,independent_shop,Planner A6 book (English),Hobonichi books & calendars,in_stock,sold_out,false
+2026-11-28T01:50:21+00:00,Indie Retailer 11,independent_shop,Weeks · Hiroko Kubota: Meteor Shower in the Light Blue Forest,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-28T10:22:35+00:00,Indie Retailer 10,independent_shop,A5 cover · Akiko Miyakoshi: An Airport at Night,Hobonichi covers,preorder,sold_out,false
+2026-11-28T12:21:36+00:00,Official Store 2,official_brand_store,Songbird in Blue · letter dot grid,Dot grid journals,in_stock,sold_out,false
+2026-11-28T19:19:50+00:00,Indie Retailer 9,independent_shop,A5 cover · Yumi Kitagishi: White Cat Village,Hobonichi covers,in_stock,sold_out,false
+2026-11-28T19:50:16+00:00,Indie Retailer 5,independent_shop,Original A6 book (English),Hobonichi books & calendars,in_stock,sold_out,false
+2026-11-28T20:50:41+00:00,Indie Retailer 18,independent_shop,Weeks · Colors: Pink Sapphire,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-28T21:20:50+00:00,Indie Retailer 5,independent_shop,Weeks Mega · Colors: Poppy Red,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-28T21:49:18+00:00,Indie Retailer 5,independent_shop,Cousin A5 book (English),Hobonichi books & calendars,in_stock,sold_out,false
+2026-11-28T21:51:29+00:00,Indie Retailer 5,independent_shop,A5 cover · Colors: Chiffon Greige,Hobonichi covers,in_stock,sold_out,false
+2026-11-28T22:50:09+00:00,Indie Retailer 2,independent_shop,Weeks cover · minä perhonen: felice (Blue),Hobonichi Weeks & Weeks Mega,in_stock,coming_soon,false
+2026-11-28T22:51:22+00:00,Indie Retailer 6,independent_shop,"Weeks · Akiko Miyakoshi: Once, in Spring",Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-28T23:20:19+00:00,Indie Retailer 11,independent_shop,Weeks · Hiroko Kubota: Meteor Shower in the Light Blue Forest,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-28T23:50:13+00:00,Indie Retailer 2,independent_shop,Weeks cover · minä perhonen: felice (Blue),Hobonichi Weeks & Weeks Mega,coming_soon,sold_out,false
+2026-11-29T00:21:37+00:00,Official Store 2,official_brand_store,Cozy Critters · 8x8 dot grid · ships now,Dot grid journals,in_stock,sold_out,false
+2026-11-29T00:50:18+00:00,Indie Retailer 11,independent_shop,Weeks · Hiroko Kubota: Meteor Shower in the Light Blue Forest,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-29T00:50:47+00:00,Indie Retailer 11,independent_shop,A6 cover · Arts&Science: Wax Coating Kip,Hobonichi covers,in_stock,sold_out,false
+2026-11-29T03:47:43+00:00,Indie Retailer 5,independent_shop,A6 cover · Akiko Miyakoshi: An Airport at Night,Hobonichi covers,in_stock,sold_out,false
+2026-11-29T08:10:19+00:00,Indie Retailer 19,independent_shop,Cousin A5 book (English),Hobonichi books & calendars,in_stock,sold_out,false
+2026-11-29T11:50:53+00:00,Indie Retailer 6,independent_shop,Weeks · Colors: Midnight Blue,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-29T15:48:45+00:00,Indie Retailer 8,independent_shop,Weeks · Moomin: At the Table,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-29T17:18:38+00:00,Indie Retailer 1,independent_shop,HON A6 · Slash (Navy),Hobonichi HON,in_stock,sold_out,false
+2026-11-29T17:20:59+00:00,Indie Retailer 5,independent_shop,Leuchtturm1917 · Bullet Journal Edition 2,Dot grid journals,in_stock,sold_out,false
+2026-11-29T18:19:06+00:00,Indie Retailer 3,independent_shop,A6 cover · TRAGEN: Black,Hobonichi covers,in_stock,sold_out,false
+2026-11-29T22:18:00+00:00,Indie Retailer 20,independent_shop,A6 cover · Yoshie Watanabe: Petit Bloom,Hobonichi covers,in_stock,sold_out,false
+2026-11-29T22:50:34+00:00,Indie Retailer 5,independent_shop,Weeks · Yumi Kitagishi: White Cat Wallpaper,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-30T01:21:09+00:00,Indie Retailer 6,independent_shop,Weeks · Colors: Pink Sapphire,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-30T03:17:50+00:00,Official Store 1,official_brand_store,A6 cover · Yoshie Watanabe: Petit Bloom,Hobonichi covers,in_stock,sold_out,false
+2026-11-30T03:45:20+00:00,Official Store 1,official_brand_store,A6 cover · Yoshie Watanabe: Petit Bloom,Hobonichi covers,sold_out,in_stock,true
+2026-11-30T03:50:14+00:00,Indie Retailer 6,independent_shop,A5 cover · Yumi Kitagishi: White Cat Village,Hobonichi covers,in_stock,sold_out,false
+2026-11-30T07:17:40+00:00,Official Store 1,official_brand_store,A6 cover · Yoshie Watanabe: Petit Bloom,Hobonichi covers,in_stock,sold_out,false
+2026-11-30T08:17:46+00:00,Official Store 1,official_brand_store,A6 cover · Yoshie Watanabe: Petit Bloom,Hobonichi covers,sold_out,in_stock,true
+2026-11-30T09:21:16+00:00,Indie Retailer 6,independent_shop,Weeks · V&A: Leicester,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-30T10:18:02+00:00,Indie Retailer 7,independent_shop,Weeks · Yumi Kitagishi: White Cat Wallpaper,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-30T11:47:41+00:00,Official Store 1,official_brand_store,A6 cover · Yoshie Watanabe: Petit Bloom,Hobonichi covers,in_stock,sold_out,false
+2026-11-30T12:47:42+00:00,Official Store 1,official_brand_store,A6 cover · Yoshie Watanabe: Petit Bloom,Hobonichi covers,sold_out,in_stock,true
+2026-11-30T15:48:35+00:00,Indie Retailer 3,independent_shop,Weeks · Shirt Fabric: Graph Plaid,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-30T15:51:23+00:00,Indie Retailer 10,independent_shop,Weeks Mega · Bow & Tie: Candy Dream,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-30T16:21:30+00:00,Official Store 3,official_brand_store,Bullet Journal Edition 2 · Purple26,Dot grid journals,in_stock,sold_out,false
+2026-11-30T16:47:40+00:00,Official Store 1,official_brand_store,A6 cover · Yoshie Watanabe: Petit Bloom,Hobonichi covers,in_stock,sold_out,false
+2026-11-30T16:47:58+00:00,Indie Retailer 7,independent_shop,Weeks · Yumi Kitagishi: White Cat Wallpaper,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-30T17:47:39+00:00,Official Store 1,official_brand_store,A6 cover · Yoshie Watanabe: Petit Bloom,Hobonichi covers,sold_out,in_stock,true
+2026-11-30T18:51:06+00:00,Indie Retailer 5,independent_shop,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,in_stock,sold_out,false
+2026-11-30T19:17:41+00:00,Official Store 1,official_brand_store,A6 cover · Yoshie Watanabe: Petit Bloom,Hobonichi covers,in_stock,sold_out,false
+2026-11-30T20:17:45+00:00,Official Store 1,official_brand_store,A6 cover · Yoshie Watanabe: Petit Bloom,Hobonichi covers,sold_out,in_stock,true
+2026-11-30T20:21:52+00:00,Indie Retailer 21,independent_shop,Rhodia · Goalbook softcover dot grid notebook,Dot grid journals,in_stock,sold_out,false
+2026-11-30T21:51:15+00:00,Indie Retailer 5,independent_shop,Weeks · Moomin: A Day in the Life of Snufkin,Hobonichi Weeks & Weeks Mega,sold_out,in_stock,true
+2026-11-30T23:17:41+00:00,Official Store 1,official_brand_store,A6 cover · Yoshie Watanabe: Petit Bloom,Hobonichi covers,in_stock,sold_out,false
