@@ -4,7 +4,7 @@ Part of [Stationery Drop Watch — Open Restock Datasets](../README.md). This fo
 
 Publisher: Stationery Drop Watch LLC
 Source report: [November 2026 Restock Report, Issue #1](https://stationerydropwatch.com/reports/2026-11/)
-Source event log: [stationerydropwatch.com/data/changes.json](https://stationerydropwatch.com/data/changes.json)
+Terms & data license: [stationerydropwatch.com/terms/](https://stationerydropwatch.com/terms/)
 Period covered: November 1-30, 2026 (UTC calendar month)
 Report data as of: Dec 23, 2026. Event log re-fetched for this package: Dec 27, 2026, 9:25 PM ET (2,047 events, Oct 26 to Dec 28, 2026 UTC).
 
@@ -45,7 +45,7 @@ Every figure in the summary files was checked against the live report and recomp
 | `n_unit` | Unit of `n` (`cycles`) |
 | `reported_as` | The report's own wording where it differs from the numeric value (e.g. `30 min`, `under 30 min`, `too few cycles to report`) |
 
-The JSON file uses the keys `overall`, `sellout_speed_cumulative`, `store_groups`, `categories`, `fastest_products_min_3_cycles`, `top_fastest_sellout_item`, `restock_count_leaders`, and `notes`, plus provenance fields (`source_report`, `source_event_log`, `event_log_sha256`, `report_data_as_of`).
+The JSON file uses the keys `overall`, `sellout_speed_cumulative`, `store_groups`, `categories`, `fastest_products_min_3_cycles`, `top_fastest_sellout_item`, `restock_count_leaders`, and `notes`, plus provenance fields (`source_report`, `terms_url`, `report_data_as_of`).
 
 ### `sdw-restock-events-2026-11.csv`
 
@@ -57,7 +57,7 @@ One row per status change whose timestamp falls in November 2026 by UTC date, so
 | `store_label` | Anonymous store label. Official brand stores are `Official Store 1`, `Official Store 2`, and so on. Independent shops are `Indie Retailer 1`, `Indie Retailer 2`, and so on. Within each `store_group`, labels are numbered by descending November event count. Ties are broken by the earliest November event time, then by an internal identifier that is not published. The numbering does not follow shop names, and the same label is not guaranteed to mean the same shop in a later month. |
 | `store_group` | `official_brand_store` if the shop is run by the brand itself, otherwise `independent_shop`. |
 | `product_label` | Product name as recorded in the log, copied from `label` |
-| `category` | Derived report category: Hobonichi Weeks & Weeks Mega, Hobonichi covers, Dot grid journals, Hobonichi HON, or Hobonichi books & calendars. Taken from the product `type` in [stock.json](https://stationerydropwatch.com/data/stock.json), matched by product listing |
+| `category` | Derived report category: Hobonichi Weeks & Weeks Mega, Hobonichi covers, Dot grid journals, Hobonichi HON, or Hobonichi books & calendars. Derived from Stationery Drop Watch's product catalog classification, matched by product listing |
 | `status_from` | Status before the change: `in_stock`, `sold_out`, `preorder`, or `coming_soon` |
 | `status_to` | Status after the change, same values |
 | `is_restock` | `true` when `status_to` is `in_stock` (the report's definition of a restock), otherwise `false` |
@@ -105,4 +105,4 @@ Chart credit line: `Source: Stationery Drop Watch (stationerydropwatch.com/repor
 
 The data and chart in this folder are licensed by Stationery Drop Watch LLC under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-You may share and adapt them for any purpose, including commercially, as long as you give appropriate credit to Stationery Drop Watch LLC, link to https://stationerydropwatch.com/reports/2026-11/ and to the license, and indicate if changes were made. See the repository [LICENSE](../LICENSE). Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+You may share and adapt them for any purpose, including commercially, as long as you give appropriate credit to Stationery Drop Watch LLC, link to https://stationerydropwatch.com/reports/2026-11/ and to the license, and indicate if changes were made. Per [Stationery Drop Watch Terms](https://stationerydropwatch.com/terms/), CC BY 4.0 applies to these published monthly summary datasets and charts, not to live tracker feeds. See the repository [LICENSE](../LICENSE). Full license text: https://creativecommons.org/licenses/by/4.0/legalcode

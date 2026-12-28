@@ -53,6 +53,6 @@ Stationery Drop Watch LLC. (2026). November 2026 Restock Report: Sellout Speed (
 
 The datasets and charts in this repository are licensed by Stationery Drop Watch LLC under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-You may share and adapt them for any purpose, including commercially, as long as you give appropriate credit to Stationery Drop Watch LLC, link to the source report and to the license, and indicate if changes were made. Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+You may share and adapt them for any purpose, including commercially, as long as you give appropriate credit to Stationery Drop Watch LLC, link to the source report and to the license, and indicate if changes were made. Per [Stationery Drop Watch Terms](https://stationerydropwatch.com/terms/), CC BY 4.0 applies to published monthly summary datasets and charts, not to live tracker feeds. Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
 
 Stationery Drop Watch is independent and not affiliated with any brand or shop. Individual shops are not named in these datasets.
