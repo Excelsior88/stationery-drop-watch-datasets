@@ -1,0 +1,13 @@
+{
+  "issue": 1,
+  "schema_version": "1.1",
+  "report_data_as_of": "2026-12-23",
+  "period_utc": "2026-11",
+  "restock_rule": "issue-1-entry-into-in_stock",
+  "cycles": "exit_from_in_stock_in_UTC_month",
+  "source_for_boundary_event": "https://github.com/Excelsior88/stationery-drop-watch/blob/f93bd97e455acea4c03419c5292c57158160392a/site/data/changes.json",
+  "sha256": {
+    "sdw-restock-events-2026-11.csv": "8abbf732e1a5944c7eb68e9dc2b085b59bf8febe10320507517a4840b5cf646c",
+    "sdw-restock-prior-2026-11.csv": "b1a71f68cd30121cad9fa864df5e377afcee3517ceccc22b40a462d5e1350d6b"
+  }
+}
