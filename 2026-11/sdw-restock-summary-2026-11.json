@@ -102,7 +102,8 @@
       "median_time_in_stock_hours": 0.5,
       "median_reported": "30 min",
       "fastest_sellout_hours": 0.12,
-      "fastest_sellout_reported": "under 30 min"
+      "fastest_sellout_reported": "under 30 min",
+      "fastest_sellout_seconds": 442
     },
     {
       "product": "A5 cover · Glow: Chianti",
@@ -110,7 +111,8 @@
       "median_time_in_stock_hours": 0.83,
       "median_reported": "50 min",
       "fastest_sellout_hours": 0.5,
-      "fastest_sellout_reported": "30 min"
+      "fastest_sellout_reported": "30 min",
+      "fastest_sellout_seconds": 1810
     },
     {
       "product": "Weeks · Moomin: A Day in the Life of Snufkin",
@@ -118,7 +120,8 @@
       "median_time_in_stock_hours": 1.0,
       "median_reported": "1 h",
       "fastest_sellout_hours": 0.5,
-      "fastest_sellout_reported": "under 30 min"
+      "fastest_sellout_reported": "under 30 min",
+      "fastest_sellout_seconds": 1796
     },
     {
       "product": "Weeks · Moomin: At the Table",
@@ -126,7 +129,8 @@
       "median_time_in_stock_hours": 1.88,
       "median_reported": "1.9 h",
       "fastest_sellout_hours": 0.5,
-      "fastest_sellout_reported": "under 30 min"
+      "fastest_sellout_reported": "under 30 min",
+      "fastest_sellout_seconds": 1794
     },
     {
       "product": "Weeks · Shirt Fabric: Graph Plaid",
@@ -134,7 +138,8 @@
       "median_time_in_stock_hours": 2.5,
       "median_reported": "2.5 h",
       "fastest_sellout_hours": 0.41,
-      "fastest_sellout_reported": "under 30 min"
+      "fastest_sellout_reported": "under 30 min",
+      "fastest_sellout_seconds": 1491
     },
     {
       "product": "Weeks · Leather: Forest Green",
@@ -142,7 +147,8 @@
       "median_time_in_stock_hours": 2.75,
       "median_reported": "2.75 h",
       "fastest_sellout_hours": 0.41,
-      "fastest_sellout_reported": "under 30 min"
+      "fastest_sellout_reported": "under 30 min",
+      "fastest_sellout_seconds": 1491
     },
     {
       "product": "Storybook in Plum · dot grid",
@@ -150,7 +156,8 @@
       "median_time_in_stock_hours": 3.0,
       "median_reported": "3 h",
       "fastest_sellout_hours": 1.9,
-      "fastest_sellout_reported": "1.9 h"
+      "fastest_sellout_reported": "1.9 h",
+      "fastest_sellout_seconds": 6822
     },
     {
       "product": "A6 cover · Yoshie Watanabe: Petit Bloom",
@@ -158,7 +165,8 @@
       "median_time_in_stock_hours": 3.5,
       "median_reported": "3.5 h",
       "fastest_sellout_hours": 1.5,
-      "fastest_sellout_reported": "1.5 h"
+      "fastest_sellout_reported": "1.5 h",
+      "fastest_sellout_seconds": 5402
     },
     {
       "product": "Songbird in Blue · dot grid",
@@ -166,7 +174,8 @@
       "median_time_in_stock_hours": 17.99,
       "median_reported": "18 h",
       "fastest_sellout_hours": 15.49,
-      "fastest_sellout_reported": "15.5 h"
+      "fastest_sellout_reported": "15.5 h",
+      "fastest_sellout_seconds": 55766
     }
   ],
   "top_fastest_sellout_item": {
@@ -175,7 +184,8 @@
     "median_time_in_stock_hours": 0.5,
     "median_reported": "30 min",
     "fastest_sellout_hours": 0.12,
-    "fastest_sellout_reported": "under 30 min"
+    "fastest_sellout_reported": "under 30 min",
+    "fastest_sellout_seconds": 442
   },
   "restock_count_leaders": [
     {
@@ -194,10 +204,17 @@
   "notes": [
     "Shares are cumulative.",
     "A cycle is a restock followed by the next change away from in stock on the same listing. In the public log, the 94 November cycles are the completed cycles whose sellout was detected in November 2026 (UTC); one of them began on Oct 26, 2026.",
-    "Times are accurate to within about +/-30 minutes. Cycles detected less than 30 minutes apart are reported as \"under 30 minutes\".",
+    "Durations run between detections. Polls were usually about 30 minutes apart. Gaps can be longer and brief restocks can be missed.",
     "Store groups carry different product mixes, so the comparison is between groups, not identical items. Independent shops are shown only as a group, never ranked against each other.",
     "Early-November checks were less frequent; 338 of 350 November events were recorded Nov 10-30.",
     "72 historical November events were later removed from the public log (per the report coverage note).",
-    "Category is derived from Stationery Drop Watch's product catalog classification, matched by product listing."
-  ]
+    "Category is derived from Stationery Drop Watch's product catalog classification, matched by product listing.",
+    "Shop names and URLs are omitted. Precise event times and product details may permit matching to the public feed."
+  ],
+  "cohort": {
+    "rule": "issue-1-entry-into-in_stock",
+    "selected_by": "exit_from_in_stock_in_UTC_month",
+    "started_in_november": 93,
+    "started_in_october": 1
+  }
 }

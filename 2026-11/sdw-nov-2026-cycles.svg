@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="728" viewBox="0 0 424 728" role="img" aria-labelledby="title desc">
+<title id="title">Sellout speed for cycles ending in November 2026</title>
+<desc id="desc">Cumulative shares and median times between stock observations. The accompanying CSV gives the underlying numbers.</desc>
+<rect width="424" height="728" rx="14" fill="#fffcf6"/>
+<g font-family="Arial, sans-serif" fill="#292733" font-size="17">
+<text x="26" y="36" font-size="14" font-weight="700" text-anchor="start">STATIONERY DROP WATCH    /    NOV 2026</text>
+<text x="26" y="75" font-size="24" font-weight="700" text-anchor="start">How fast did restocks sell out?</text>
+<text x="26" y="103" font-size="17" font-weight="400" text-anchor="start">94 cycles ended in November. One began</text>
+<text x="26" y="125" font-size="17" font-weight="400" text-anchor="start">in October. Median time in stock was 2.75 h.</text>
+<text x="26" y="166" font-size="20" font-weight="700" text-anchor="start">Share sold out</text>
+<text x="398" y="166" font-size="16" font-weight="400" text-anchor="end">0 to 100%</text>
+<text x="26" y="198" font-size="17" font-weight="400" text-anchor="start">Within 1 hour (33 of 94)</text>
+<text x="398" y="198" font-size="17" font-weight="700" text-anchor="end">35.1%</text>
+<rect x="26" y="207" width="372.00" height="10" rx="5" fill="#e9e6de"/>
+<rect x="26" y="207" width="130.57" height="10" rx="5" fill="#a0432f"/>
+<text x="26" y="248" font-size="17" font-weight="400" text-anchor="start">Within 4 hours (57 of 94)</text>
+<text x="398" y="248" font-size="17" font-weight="700" text-anchor="end">60.6%</text>
+<rect x="26" y="257" width="372.00" height="10" rx="5" fill="#e9e6de"/>
+<rect x="26" y="257" width="225.43" height="10" rx="5" fill="#a0432f"/>
+<text x="26" y="298" font-size="17" font-weight="400" text-anchor="start">Within 24 hours (76 of 94)</text>
+<text x="398" y="298" font-size="17" font-weight="700" text-anchor="end">80.9%</text>
+<rect x="26" y="307" width="372.00" height="10" rx="5" fill="#e9e6de"/>
+<rect x="26" y="307" width="300.95" height="10" rx="5" fill="#a0432f"/>
+<text x="26" y="360" font-size="20" font-weight="700" text-anchor="start">Median time in stock</text>
+<text x="398" y="360" font-size="16" font-weight="400" text-anchor="end">0 to 24 h</text>
+<text x="26" y="392" font-size="17" font-weight="400" text-anchor="start">Official stores (64 cycles)</text>
+<text x="398" y="392" font-size="17" font-weight="700" text-anchor="end">1.95 h</text>
+<rect x="26" y="401" width="372.00" height="10" rx="5" fill="#e9e6de"/>
+<rect x="26" y="401" width="30.22" height="10" rx="5" fill="#226653"/>
+<text x="26" y="442" font-size="17" font-weight="400" text-anchor="start">Independent shops (30 cycles)</text>
+<text x="398" y="442" font-size="17" font-weight="700" text-anchor="end">20.11 h</text>
+<rect x="26" y="451" width="372.00" height="10" rx="5" fill="#e9e6de"/>
+<rect x="26" y="451" width="311.70" height="10" rx="5" fill="#226653"/>
+<text x="26" y="492" font-size="17" font-weight="400" text-anchor="start">Weeks &amp; Weeks Mega (62 cycles)</text>
+<text x="398" y="492" font-size="17" font-weight="700" text-anchor="end">1.5 h</text>
+<rect x="26" y="501" width="372.00" height="10" rx="5" fill="#e9e6de"/>
+<rect x="26" y="501" width="23.25" height="10" rx="5" fill="#226653"/>
+<text x="26" y="542" font-size="17" font-weight="400" text-anchor="start">Hobonichi covers (15 cycles)</text>
+<text x="398" y="542" font-size="17" font-weight="700" text-anchor="end">3.5 h</text>
+<rect x="26" y="551" width="372.00" height="10" rx="5" fill="#e9e6de"/>
+<rect x="26" y="551" width="54.25" height="10" rx="5" fill="#226653"/>
+<text x="26" y="592" font-size="17" font-weight="400" text-anchor="start">Dot grid journals (11 cycles)</text>
+<text x="398" y="592" font-size="17" font-weight="700" text-anchor="end">15.5 h</text>
+<rect x="26" y="601" width="372.00" height="10" rx="5" fill="#e9e6de"/>
+<rect x="26" y="601" width="240.25" height="10" rx="5" fill="#226653"/>
+<text x="26" y="655" font-size="16" font-weight="400" text-anchor="start">Times measure gaps between checks. Brief</text>
+<text x="26" y="677" font-size="16" font-weight="400" text-anchor="start">restocks may go unseen. Shares overlap.</text>
+<text x="26" y="707" font-size="14" font-weight="700" text-anchor="start">Monthly Restock Report   /   Issue 1   /   CC BY 4.0</text>
+</g>
+</svg>
